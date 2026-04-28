@@ -1,0 +1,4 @@
+import api from "./axiosConfig";
+
+export const loginUser = (data) => api.post("/auth/login", data);
+export const signupUser = (data) => api.post("/auth/signup", data);
